@@ -20,5 +20,9 @@ public class Test {
             s.hienThiThongTin();
             System.out.println("--------------------");
         }
+
+        // Thay doi thong tin sach
+        s1.setSoLuong(25);
+        System.out.println("So luong sach sau khi cap nhat: " + s1.getSoLuong());
     }
 }
